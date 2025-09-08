@@ -1,6 +1,6 @@
 {
   "currentAct": 1,
-  "currentScene": "N00-warmup",
+  "currentScene": "N03-map-filter",
   "completedScenes": [
     "N00-intro",
     "N01-functions"
@@ -62,10 +62,17 @@
       "attempts": 0,
       "status": "started",
       "timeSpent": 0
+    },
+    "N03-map-filter": {
+      "startTime": "2025-09-08T14:00:07.047Z",
+      "attempts": 1,
+      "status": "base",
+      "timeSpent": 7,
+      "lastValidation": "2025-09-08T14:07:00.077Z"
     }
   },
   "hintsUsed": {},
   "totalScore": 0,
   "studentId": "student",
-  "lastUpdated": "2025-09-08T09:56:03.065Z"
+  "lastUpdated": "2025-09-08T14:07:00.077Z"
 }
