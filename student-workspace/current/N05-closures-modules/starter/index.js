@@ -7,6 +7,7 @@
  */
 function createCounter(start = 0) {
   // TODO: Retourner { next:()=>++count, value:()=>count }
+  return {next: () => ++count,value: () => count};
 }
 
 /**
@@ -14,6 +15,8 @@ function createCounter(start = 0) {
  */
 function createLogger() {
   // TODO: Retourner { log:(m)=>..., get:()=>[...], clear:()=>... }
+  let messages = [];
+  return {log: (m) => { messages.push(m); },get: () => [...messages],clear: () => { messages = []; }};
 }
 
 /**
@@ -21,6 +24,17 @@ function createLogger() {
  */
 function createCache() {
   // TODO: get/set/has/size avec encapsulation
+  const store = {};
+  let count = 0;
+  return {
+    set: (key, value) => {
+      if (!(key in store)) count++;
+      store[key] = value;
+    },
+    get: (key) => store[key],
+    has: (key) => key in store,
+    size: () => count
+  };
 }
 
 /**
